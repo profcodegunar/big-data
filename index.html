@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Big Data - Las 5V | Aplicación Educativa</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1e40af',
+                        secondary: '#1e3a8a',
+                        accent: '#3b82f6'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+        }
+        
+        .card-shadow {
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .dark .card-shadow {
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+        }
+        
+        .section-divider {
+            background: linear-gradient(90deg, transparent, #e5e7eb, transparent);
+            height: 1px;
+        }
+        
+        .dark .section-divider {
+            background: linear-gradient(90deg, transparent, #374151, transparent);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 dark:bg-gray-900 text-gray-900 dark:text-gray-100 transition-colors duration-300">
+    <!-- Header -->
+    <header class="gradient-bg text-white shadow-lg">
+        <div class="container mx-auto px-4 py-6">
+            <div class="flex flex-col md:flex-row items-center justify-between">
+                <div class="flex items-center space-x-4 mb-4 md:mb-0">
+                    <div class="w-12 h-12 bg-white rounded-lg flex items-center justify-center">
+                        <div class="text-primary font-bold text-xl">BD</div>
+                    </div>
+                    <div>
+                        <h1 class="text-2xl md:text-3xl font-bold">Big Data - Las 5V</h1>
+                        <p class="text-blue-100 text-sm">Aplicación Educativa</p>
+                    </div>
+                </div>
+                <div class="text-center md:text-right">
+                    <p class="text-blue-100 text-sm">I.E.P EMANUEL - PICHANAKI</p>
+                    <p class="text-blue-100 text-xs">450 estudiantes • Inicial, Primaria y Secundaria</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container mx-auto px-4 py-8">
+        <!-- Introducción -->
+        <section class="mb-12">
+            <div class="bg-white dark:bg-gray-800 rounded-lg p-6 md:p-8 card-shadow">
+                <h2 class="text-2xl md:text-3xl font-bold text-primary dark:text-accent mb-6">Introducción al Big Data</h2>
+                <p class="text-gray-700 dark:text-gray-300 text-lg leading-relaxed mb-4">
+                    El Big Data se caracteriza por cinco dimensiones fundamentales conocidas como las "5V". Estas dimensiones nos ayudan a comprender y gestionar grandes volúmenes de información en cualquier organización, incluyendo instituciones educativas como la I.E.P EMANUEL - PICHANAKI.
+                </p>
+                <p class="text-gray-700 dark:text-gray-300 leading-relaxed">
+                    A continuación, exploraremos cada una de estas dimensiones con ejemplos prácticos aplicados a nuestra institución educativa, que cuenta con aproximadamente 450 estudiantes distribuidos en los niveles inicial, primaria y secundaria.
+                </p>
+            </div>
+        </section>
+
+        <!-- Las 5V del Big Data -->
+        <section class="space-y-8">
+            <!-- 1. Volumen -->
+            <div class="bg-white dark:bg-gray-800 rounded-lg p-6 md:p-8 card-shadow">
+                <div class="flex items-center mb-6">
+                    <div class="w-8 h-8 bg-primary text-white rounded-full flex items-center justify-center font-bold mr-4">1</div>
+                    <h3 class="text-2xl font-bold text-primary dark:text-accent">Volumen</h3>
+                </div>
+                
+                <div class="mb-6">
+                    <h4 class="text-lg font-semibold mb-3 text-gray-800 dark:text-gray-200">Concepto:</h4>
+                    <p class="text-gray-700 dark:text-gray-300 leading-relaxed">
+                        Se refiere a la cantidad masiva de datos generados y almacenados. En el contexto educativo, esto incluye toda la información académica, administrativa y operativa de la institución.
+                    </p>
+                </div>
+
+                <div class="mb-6">
+                    <h4 class="text-lg font-semibold mb-3 text-gray-800 dark:text-gray-200">Ejemplo en I.E.P EMANUEL - PICHANAKI:</h4>
+                    <div class="bg-gray-50 dark:bg-gray-700 p-4 rounded-lg">
+                        <ul class="space-y-2 text-gray-700 dark:text-gray-300">
+                            <li>• Registros académicos de 450 estudiantes (notas, asistencias, evaluaciones)</li>
+                            <li>• Datos administrativos del personal docente y administrativo</li>
+                            <li>• Información de matrícula por 3 niveles educativos</li>
+                            <li>• Registros de actividades extracurriculares y eventos</li>
+                            <li>• Historiales de comunicación con padres de familia</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-3 text-gray-800 dark:text-gray-200">Aplicación Práctica:</h4>
+                    <p class="text-gray-700 dark:text-gray-300">
+                        Con 450 estudiantes generando datos diarios durante 200 días académicos, la institución maneja aproximadamente 90,000 registros de asistencia anuales, más las calificaciones, tareas y evaluaciones correspondientes.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 2. Velocidad -->
+            <div class="bg-white dark:bg-gray-800 rounded-lg p-6 md:p-8 card-shadow">
+                <div class="flex items-center mb-6">
+                    <div class="w-8 h-8 bg-primary text-white rounded-full flex items-center justify-center font-bold mr-4">2</div>
+                    <h3 class="text-2xl font-bold text-primary dark:text-accent">Velocidad</h3>
+                </div>
+                
+                <div class="mb-6">
+                    <h4 class="text-lg font-semibold mb-3 text-gray-800 dark:text-gray-200">Concepto:</h4>
+                    <p class="text-gray-700 dark:text-gray-300 leading-relaxed">
+                        La rapidez con la que se generan, procesan y analizan los datos. En educación, esto determina qué tan rápido se puede responder a situaciones académicas y administrativas.
+                    </p>
+                </div>
+
+                <div class="mb-6">
+                    <h4 class="text-lg font-semibold mb-3 text-gray-800 dark:text-gray-200">Ejemplo en I.E.P EMANUEL - PICHANAKI:</h4>
+                    <div class="bg-gray-50 dark:bg-gray-700 p-4 rounded-lg">
+                        <ul class="space-y-2 text-gray-700 dark:text-gray-300">
+                            <li>• Registro de asistencia en tiempo real durante el inicio de clases</li>
+                            <li>• Actualización inmediata de calificaciones en el sistema</li>
+                            <li>• Notificaciones automáticas a padres sobre ausencias</li>
+                            <li>• Procesamiento rápido de inscripciones y matrículas</li>
+                            <li>• Generación instantánea de reportes académicos</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-3 text-gray-800 dark:text-gray-200">Aplicación Práctica:</h4>
+                    <p class="text-gray-700 dark:text-gray-300">
+                        Los docentes pueden registrar la asistencia de sus 25-30 estudiantes por aula en menos de 5 minutos, y los padres reciben notificaciones automáticas en caso de ausencias en tiempo real.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 3. Variedad -->
+            <div class="bg-white dark:bg-gray-800 rounded-lg p-6 md:p-8 card-shadow">
+                <div class="flex items-center mb-6">
+                    <div class="w-8 h-8 bg-primary text-white rounded-full flex items-center justify-center font-bold mr-4">3</div>
+                    <h3 class="text-2xl font-bold text-primary dark:text-accent">Variedad</h3>
+                </div>
+                
+                <div class="mb-6">
+                    <h4 class="text-lg font-semibold mb-3 text-gray-800 dark:text-gray-200">Concepto:</h4>
+                    <p class="text-gray-700 dark:text-gray-300 leading-relaxed">
+                        Los diferentes tipos y formatos de datos que se manejan. Incluye datos estructurados, semiestructurados y no estructurados.
+                    </p>
+                </div>
+
+                <div class="mb-6">
+                    <h4 class="text-lg font-semibold mb-3 text-gray-800 dark:text-gray-200">Ejemplo en I.E.P EMANUEL - PICHANAKI:</h4>
+                    <div class="bg-gray-50 dark:bg-gray-700 p-4 rounded-lg">
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <h5 class="font-medium text-gray-800 dark:text-gray-200 mb-2">Datos Estructurados:</h5>
+                                <ul class="space-y-1 text-sm text-gray-700 dark:text-gray-300">
+                                    <li>• Bases de datos de estudiantes</li>
+                                    <li>• Registros de calificaciones</li>
+                                    <li>• Horarios de clases</li>
+                                    <li>• Datos financieros</li>
+                                </ul>
+                            </div>
+                            <div>
+                                <h5 class="font-medium text-gray-800 dark:text-gray-200 mb-2">Datos No Estructurados:</h5>
+                                <ul class="space-y-1 text-sm text-gray-700 dark:text-gray-300">
+                                    <li>• Documentos PDF</li>
+                                    <li>• Fotografías de eventos</li>
+                                    <li>• Grabaciones de clases virtuales</li>
+                                    <li>• Correos electrónicos</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-3 text-gray-800 dark:text-gray-200">Aplicación Práctica:</h4>
+                    <p class="text-gray-700 dark:text-gray-300">
+                        La institución maneja desde hojas de cálculo con notas hasta videos de presentaciones estudiantiles, fotografías de actividades escolares y documentos administrativos en diversos formatos.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 4. Veracidad -->
+            <div class="bg-white dark:bg-gray-800 rounded-lg p-6 md:p-8 card-shadow">
+                <div class="flex items-center mb-6">
+                    <div class="w-8 h-8 bg-primary text-white rounded-full flex items-center justify-center font-bold mr-4">4</div>
+                    <h3 class="text-2xl font-bold text-primary dark:text-accent">Veracidad</h3>
+                </div>
+                
+                <div class="mb-6">
+                    <h4 class="text-lg font-semibold mb-3 text-gray-800 dark:text-gray-200">Concepto:</h4>
+                    <p class="text-gray-700 dark:text-gray-300 leading-relaxed">
+                        La calidad, precisión y confiabilidad de los datos. Es crucial para tomar decisiones educativas basadas en información fidedigna.
+                    </p>
+                </div>
+
+                <div class="mb-6">
+                    <h4 class="text-lg font-semibold mb-3 text-gray-800 dark:text-gray-200">Ejemplo en I.E.P EMANUEL - PICHANAKI:</h4>
+                    <div class="bg-gray-50 dark:bg-gray-700 p-4 rounded-lg">
+                        <ul class="space-y-2 text-gray-700 dark:text-gray-300">
+                            <li>• Verificación cruzada de datos de matrícula con documentos oficiales</li>
+                            <li>• Validación de calificaciones mediante múltiples fuentes</li>
+                            <li>• Confirmación de asistencia con registros de ingreso</li>
+                            <li>• Auditorías periódicas de información académica</li>
+                            <li>• Protocolos de validación de datos de contacto de padres</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-3 text-gray-800 dark:text-gray-200">Aplicación Práctica:</h4>
+                    <p class="text-gray-700 dark:text-gray-300">
+                        Implementación de sistemas de doble verificación para el registro de notas de los 450 estudiantes, asegurando que no haya errores en el promedio académico que determina la promoción al siguiente grado.
+                    </p>
+                </div>
+            </div>
+
+            <!-- 5. Valor -->
+            <div class="bg-white dark:bg-gray-800 rounded-lg p-6 md:p-8 card-shadow">
+                <div class="flex items-center mb-6">
+                    <div class="w-8 h-8 bg-primary text-white rounded-full flex items-center justify-center font-bold mr-4">5</div>
+                    <h3 class="text-2xl font-bold text-primary dark:text-accent">Valor</h3>
+                </div>
+                
+                <div class="mb-6">
+                    <h4 class="text-lg font-semibold mb-3 text-gray-800 dark:text-gray-200">Concepto:</h4>
+                    <p class="text-gray-700 dark:text-gray-300 leading-relaxed">
+                        La capacidad de extraer información útil y significativa de los datos para mejorar los procesos y tomar decisiones estratégicas.
+                    </p>
+                </div>
+
+                <div class="mb-6">
+                    <h4 class="text-lg font-semibold mb-3 text-gray-800 dark:text-gray-200">Ejemplo en I.E.P EMANUEL - PICHANAKI:</h4>
+                    <div class="bg-gray-50 dark:bg-gray-700 p-4 rounded-lg">
+                        <ul class="space-y-2 text-gray-700 dark:text-gray-300">
+                            <li>• Identificación de estudiantes con riesgo de deserción escolar</li>
+                            <li>• Análisis de tendencias de rendimiento por área académica</li>
+                            <li>• Optimización de recursos educativos según demanda</li>
+                            <li>• Mejora de metodologías pedagógicas basada en resultados</li>
+                            <li>• Planificación estratégica para el crecimiento institucional</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="text-lg font-semibold mb-3 text-gray-800 dark:text-gray-200">Aplicación Práctica:</h4>
+                    <p class="text-gray-700 dark:text-gray-300">
+                        Análisis de datos de asistencia y calificaciones para identificar que el 15% de estudiantes de secundaria necesitan refuerzo académico, permitiendo implementar programas de tutoría específicos para mejorar el rendimiento general.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Conclusiones -->
+        <section class="mt-12">
+            <div class="bg-gradient-to-r from-primary to-accent text-white rounded-lg p-6 md:p-8 card-shadow">
+                <h2 class="text-2xl md:text-3xl font-bold mb-6">Conclusiones</h2>
+                <div class="space-y-4 text-lg leading-relaxed">
+                    <p>
+                        La implementación de las 5V del Big Data en la I.E.P EMANUEL - PICHANAKI representa una oportunidad estratégica para optimizar la gestión educativa y mejorar los resultados académicos de nuestros 450 estudiantes.
+                    </p>
+                    <p>
+                        El <strong>volumen</strong> de datos generados diariamente nos permite tener un registro completo del desempeño institucional. La <strong>velocidad</strong> en el procesamiento facilita la toma de decisiones oportunas para el beneficio estudiantil.
+                    </p>
+                    <p>
+                        La <strong>variedad</strong> de formatos de datos enriquece nuestra comprensión del entorno educativo, mientras que la <strong>veracidad</strong> garantiza que nuestras decisiones se basen en información confiable y precisa.
+                    </p>
+                    <p>
+                        Finalmente, el <strong>valor</strong> extraído de estos datos nos permite no solo mejorar continuamente nuestros procesos educativos, sino también anticiparnos a las necesidades de nuestros estudiantes de inicial, primaria y secundaria, contribuyendo así al desarrollo integral de la comunidad educativa de Pichanaki.
+                    </p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 dark:bg-gray-900 text-white py-6 mt-12">
+        <div class="container mx-auto px-4">
+            <div class="section-divider mb-6"></div>
+            <div class="text-center">
+                <p class="text-lg font-medium">ESTUDIANTE: GUNAR CASTRO IÑIGO</p>
+                <p class="text-gray-400 mt-1">ISAM 2025</p>
+                <p class="text-sm text-gray-500 mt-2">Aplicación Educativa - Big Data y las 5V</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Dark mode detection and toggle
+        if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+            document.documentElement.classList.add('dark');
+        }
+        
+        window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', event => {
+            if (event.matches) {
+                document.documentElement.classList.add('dark');
+            } else {
+                document.documentElement.classList.remove('dark');
+            }
+        });
+
+        // Smooth scrolling for better UX
+        document.addEventListener('DOMContentLoaded', function() {
+            const links = document.querySelectorAll('a[href^="#"]');
+            for (const link of links) {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth'
+                        });
+                    }
+                });
+            }
+        });
+
+        // Add animation on scroll for cards
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Apply animation to cards
+        document.addEventListener('DOMContentLoaded', function() {
+            const cards = document.querySelectorAll('.card-shadow');
+            cards.forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(card);
+            });
+        });
+    </script>
+</body>
+</html>
